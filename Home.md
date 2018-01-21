@@ -6,10 +6,12 @@
 ### **LETALSKE KARTE.SI**
 Potovalna agencija [Letake Karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) se že od leta 2015 ukvarja s spletno prodajo letalskih kart.
 
-### **DODATNE MOŽNOSTI**
-[Letake Karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) nudijo kupcem:
+### **PONUDBA**
+[Letake Karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) nudijo in omogočajo kupcem:
 * možnost ogleda raznih ugodnosti, katere nudijo zraven letalske karte še možnost nastanitve v hotelu
 * možnost ogleda kontakta, kateri nudi vsem kupcem dodatne informacije
+* hiter in enostaven nakup letalskih kart 
+* ugodne cene letovanj
 
 ### **KJE NAS NAJDETE**
 Najdete nas na naslovu _Taborska ulica 10, 2000 Maribor, Slovenija_
