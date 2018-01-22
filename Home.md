@@ -14,7 +14,7 @@ Potovalna agencija [Letake Karte.si](https://gomockingbird.com/projects/542c40r/
 * ugodne cene letovanj
 
 ### **KJE NAS NAJDETE**
-Najdete nas na naslovu _Taborska ulica 10, 2000 Maribor, Slovenija_
+Najdete nas na naslovu: _Taborska ulica 10, 2000 Maribor, Slovenija_
 
 ### **DELOVNI ČAS**
 * Ponedeljek: **08.00-20.00**
