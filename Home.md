@@ -1,7 +1,7 @@
 # **Dobrodošli na strani _Letalske Karte.si!_**
 
 ### **KAJ SO LETALSKE KARTE.SI**
-[Letake Karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) je potovalna agencija, ki vsem kupcem omogoča nakup letalske karte preko spleta. 
+[Letalske Karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) je potovalna agencija, ki vsem kupcem omogoča nakup letalske karte preko spleta. 
 
 ### **LETALSKE KARTE.SI**
 Potovalna agencija [Letake Karte.si](https://gomockingbird.com/projects/542c40r/4gXVnC) se že od leta 2015 ukvarja s spletno prodajo letalskih kart.
